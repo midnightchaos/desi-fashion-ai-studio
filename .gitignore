@@ -1,0 +1,152 @@
+# ============================================================
+# DESI FASHION AI STUDIO — .gitignore
+# ============================================================
+
+# -----------------------------------------------------------
+# 🔐 SECRETS — NEVER COMMIT THESE
+# -----------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.json
+api_keys.txt
+token.txt
+
+# -----------------------------------------------------------
+# Python
+# -----------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+pr/venv/
+
+# -----------------------------------------------------------
+# Node / Frontend
+# -----------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Build outputs
+dist/
+build/
+.vite/
+*.local
+
+# -----------------------------------------------------------
+# AI / ML artefacts
+# -----------------------------------------------------------
+# Model weights and checkpoints (large / proprietary)
+models/weights/
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.gguf
+
+# Generated test outputs
+test_output.png
+gemini_test_output.png
+outputs/
+generated/
+temp/
+tmp/
+
+# User data (real accounts, real generated images — never commit)
+data/portfolios/
+
+# -----------------------------------------------------------
+# IDE & Editor
+# -----------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# -----------------------------------------------------------
+# OS
+# -----------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# -----------------------------------------------------------
+# Logs & Databases
+# -----------------------------------------------------------
+*.log
+*.sqlite
+*.sqlite3
+*.db
+logs/
+
+# -----------------------------------------------------------
+# Testing
+# -----------------------------------------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+
+# -----------------------------------------------------------
+# Misc
+# -----------------------------------------------------------
+*.bak
+*.backup
+*.orig
+.cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
